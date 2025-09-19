@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+</head>
+<body>
+    <header>
+        <nav>
+             
+            <a href="{{ url_for('index') }}" class="logo">FlaskApp Demo</a>
+            <ul>
+                <li> <a href="{{ url_for('index') }}">Home</a></li>
+                <li> <a href="{{ url_for('about_me') }}">About</a></li>
+                 <li> <a href="{{ url_for('show_all_items') }}">Items</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome, {{ user }}</h1>
+        </section>
+    </main>
+    
+   
+</body>
+</html>
